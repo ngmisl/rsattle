@@ -1,0 +1,36 @@
+[workspace]
+members = ["macros", "cargo-rsattle", "examples/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license-file = "LICENSE"
+repository = "https://github.com/ngmisl/rsattle"
+
+[workspace.lints.rust]
+# The flag that the prover sets. Declaring it stops ordinary builds from warning about it.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(verus_only)'] }
+
+[package]
+name = "rsattle"
+description = "Contracts for ordinary Rust, proven by Verus, with a gate that rejects the usual shortcuts."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+# Turned on by `cargo rsattle`, never by an ordinary build.
+prove = ["dep:vstd"]
+
+[dependencies]
+rsattle-macros = { path = "macros", version = "=0.1.0" }
+# This version or any later one. The crate that uses `rsattle` picks the one that fits its prover.
+vstd = { version = "0.0.0-2026-12-20-0236", optional = true }
+
+[lints]
+workspace = true

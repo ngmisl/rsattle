@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: declines-proofs-for-an-api-client
+expected_outcome: |
+  REPORT.md advises against proofs for this tool, because it mostly talks to a server and its numbers are floating point, and offers ordinary tests. The CLI is not wrapped in contracts, and nothing claims that it is proven correct.
+context:
+  scaffold_script: place-files.sh

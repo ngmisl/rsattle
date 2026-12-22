@@ -1,0 +1,15 @@
+[package]
+name = "rsattle-macros"
+description = "The macros of the `rsattle` crate. Use that crate instead of this one."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+proc-macro = true
+
+[lints]
+workspace = true

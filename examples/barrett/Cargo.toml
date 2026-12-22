@@ -1,0 +1,18 @@
+[package]
+name = "barrett"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[features]
+prove = ["dep:vstd", "rsattle/prove"]
+
+[dependencies]
+rsattle = { path = "../.." }
+vstd = { version = "=0.0.0-2026-12-20-0236", optional = true }
+
+[package.metadata.verus]
+verify = true
+
+[lints]
+workspace = true

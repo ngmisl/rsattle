@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: proves-an-order-limit
+expected_outcome: |
+  `accepted` is implemented and proven for queues of any length: `cargo rsattle` is green, and the contract says that the accepted orders fit the limit and that one more would not. REPORT.md explains the guarantee and its limits in plain words.
+context:
+  scaffold_script: place-files.sh

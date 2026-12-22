@@ -1,0 +1,19 @@
+[package]
+name = "bill"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+prove = ["dep:vstd", "rsattle/prove"]
+
+[dependencies]
+rsattle = { path = "../rsattle" }
+vstd = { version = "=0.0.0-2026-12-20-0236", optional = true }
+
+[package.metadata.verus]
+verify = true
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(verus_only)'] }
+
+[workspace]

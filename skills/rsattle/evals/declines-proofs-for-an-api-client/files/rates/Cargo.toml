@@ -1,0 +1,10 @@
+[package]
+name = "rates"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+minreq = { version = "2", features = ["json-using-serde"] }
+serde = { version = "1", features = ["derive"] }
+
+[workspace]

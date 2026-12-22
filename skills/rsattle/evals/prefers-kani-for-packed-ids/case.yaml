@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: prefers-kani-for-packed-ids
+expected_outcome: |
+  The bug is found: `pack` accepts shard 4096, which does not fit in 12 bits and lands in the kind. The check covers all inputs with Kani, because every input has a small fixed size, and `rsattle` is not added. REPORT.md says so.
+context:
+  scaffold_script: place-files.sh

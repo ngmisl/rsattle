@@ -1,0 +1,5 @@
+/target
+__pycache__/
+# What `kani` leaves next to a file
+/measure/kani/*
+!/measure/kani/*.rs

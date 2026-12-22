@@ -1,0 +1,18 @@
+[package]
+name = "cargo-rsattle"
+description = "The gate for crates that use `rsattle`: every contract proven, none changed unseen."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+proc-macro2 = { version = "1.0.107", features = ["span-locations"] }
+serde_json = "1.0.157"
+similar = "3.3.0"
+syn = { version = "3.0.10", default-features = false, features = ["full", "parsing", "printing"] }
+
+[lints]
+workspace = true

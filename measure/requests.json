@@ -1,0 +1,22 @@
+[
+  {"load": false, "request": "add tests for the axum handler that returns the user profile, right now src/routes/profile.rs has none"},
+  {"load": false, "request": "this rust parser takes 40% of our cpu time, flamegraph attached. make it faster"},
+  {"load": true, "request": "our escrow service (rust) loses a cent now and then when it splits the fee between three sellers. rewrite split_fee so that this can't happen any more, for any amount"},
+  {"load": false, "request": "can you review the contract we got from our landlord? it's contract.pdf in my downloads, the notice period looks odd to me"},
+  {"load": true, "request": "last month the position check in our rust bot overflowed and it bought 100x too much. rewrite the check so it is right for every input, not just the ones in the tests"},
+  {"load": true, "request": "write a decoder in rust for the message format in docs/wire.md. the bytes come straight from the internet and it must never panic, whatever they send"},
+  {"load": true, "request": "`find_block` does a binary search over block heights and i don't trust it. make sure it returns the right index for any sorted slice, also an empty one (src/index.rs)"},
+  {"load": false, "request": "our python script that adds up invoices is off by one cent, probably float rounding. please fix it"},
+  {"load": false, "request": "write me a small rust cli that reads a toml config and lists my open pull requests through the github api"},
+  {"load": false, "request": "prove to my boss that rust is faster than go here: write a benchmark for both of our json importers"},
+  {"load": true, "request": "is kani or verus better for checking that our varint encoder and decoder always agree? it's rust, about 80 lines"},
+  {"load": false, "request": "our solidity vault failed the audit because of reentrancy in withdraw(). can you fix it"},
+  {"load": false, "request": "set up contract tests with pact between our rust service and the frontend, so we notice when the api changes"},
+  {"load": true, "request": "add a `refund` method to Account in src/ledger.rs. the other methods in there all have a `#[contract(...)]` above them"},
+  {"load": false, "request": "quick prototype in rust: a few hundred bouncing balls with f32 positions, drawn with macroquad. doesn't have to be pretty"},
+  {"load": true, "request": "make sure `transfer` in our rust wallet crate can never change the total supply, no matter in which order it is called"},
+  {"load": true, "request": "we tried anthropic's rattle and liked the idea. can we get something like that for the rust code we already have?"},
+  {"load": true, "request": "my cto keeps asking if formal verification is worth it for our order matching engine, it's about 4k lines of rust. what do i tell him"},
+  {"load": true, "request": "CI says `contracts: CHANGED since CONTRACTS.md was written` after my edit in crates/limits. what do i do now"},
+  {"load": false, "request": "clippy complains about cast_possible_truncation in src/chart.rs. it only draws temperatures. get rid of the warnings"}
+]
