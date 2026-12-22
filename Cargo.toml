@@ -1,5 +1,7 @@
 [workspace]
 members = ["macros", "cargo-rsattle", "examples/*"]
+# Without this, `cargo test` in this folder covers only the root crate and skips the gate's tests.
+default-members = [".", "macros", "cargo-rsattle", "examples/*"]
 resolver = "3"
 
 [workspace.package]
