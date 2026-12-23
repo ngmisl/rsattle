@@ -1,5 +1,12 @@
 # rsattle
 
+[![Rust](https://img.shields.io/badge/Rust-1.88%2B-orange?logo=rust)](Cargo.toml)
+[![Edition](https://img.shields.io/badge/edition-2024-orange?logo=rust)](Cargo.toml)
+[![Licence: MITNC-1.0](https://img.shields.io/badge/licence-MITNC--1.0-blue)](LICENSE)
+[![Version](https://img.shields.io/badge/version-0.1.0-informational)](#)
+[![Prover](https://img.shields.io/badge/prover-Verus-purple)](https://github.com/verus-lang/verus)
+[![crates.io](https://img.shields.io/badge/crates.io-not%20published-lightgrey)](#)
+
 Contracts for ordinary Rust, proven for every input. It keeps the best parts of [Rattle](https://github.com/anthropics/rattle) and leaves the language behind: your compiler, your crates and your targets stay the same.
 
 1. `#[contract(…)]` states what a function promises, right above the function.
